@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "0696a16725f4fab15f1f",
+  "position": {
+    "x": 212.05479452054797,
+    "y": 111.78082191780823,
+    "z": 10000,
+    "height": 560.54794520547955,
+    "width": 852.32876712328778,
+    "tabOrder": 9000
+  },
+  "visualGroup": {
+    "displayName": "Connect dialog",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

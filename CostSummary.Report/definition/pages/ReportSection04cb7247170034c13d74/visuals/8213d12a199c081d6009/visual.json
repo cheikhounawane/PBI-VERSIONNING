@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "8213d12a199c081d6009",
+  "position": {
+    "x": 216,
+    "y": 112.00000000000001,
+    "z": 7000,
+    "height": 176,
+    "width": 848,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "The "
+                  },
+                  {
+                    "value": "Cost summary report",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "color": "#6f4bb2"
+                    }
+                  },
+                  {
+                    "value": " provides several summaries of your effective (amortized) and billed costs based on the FinOps Open Cost and Usage Specification (FOCUS). Amortization breaks down reservation and savings plan purchases and allocates costs to the resources that received the benefit. Effective costs will not match your invoice."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "This report helps implement the "
+                  },
+                  {
+                    "value": "Reporting and analytics capability",
+                    "textStyle": {
+                      "color": "#6f4bb2"
+                    },
+                    "url": "https://learn.microsoft.com/cloud-computing/finops/framework/understand/reporting"
+                  },
+                  {
+                    "value": " in the FinOps Framework."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Learn more",
+                    "textStyle": {
+                      "color": "#6f4bb2"
+                    },
+                    "url": "https://aka.ms/ftk/pbi/CostSummary"
+                  },
+                  {
+                    "value": "﻿"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Description'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

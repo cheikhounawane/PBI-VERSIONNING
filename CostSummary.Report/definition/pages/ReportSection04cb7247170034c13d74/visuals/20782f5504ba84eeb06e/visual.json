@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "20782f5504ba84eeb06e",
+  "position": {
+    "x": 792,
+    "y": 304,
+    "z": 4000,
+    "height": 312,
+    "width": 272.00000000000011,
+    "tabOrder": 7000
+  },
+  "visualGroup": {
+    "displayName": "Get data copy",
+    "groupMode": "ScaleMode"
+  }
+}

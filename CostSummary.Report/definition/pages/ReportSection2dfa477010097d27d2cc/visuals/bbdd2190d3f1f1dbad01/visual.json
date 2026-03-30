@@ -1,0 +1,193 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "bbdd2190d3f1f1dbad01",
+  "position": {
+    "x": 8,
+    "y": 2128,
+    "z": 19000,
+    "height": 216,
+    "width": 1264,
+    "tabOrder": 19000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Costs"
+                        }
+                      },
+                      "Property": "ChargePeriodStart"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "Costs.ChargePeriodStart",
+              "nativeQueryRef": "Count of ChargePeriodStart",
+              "displayName": "Row count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "ChargeCategory"
+                }
+              },
+              "queryRef": "Costs.ChargeCategory",
+              "nativeQueryRef": "ChargeCategory"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "ChargeClass"
+                }
+              },
+              "queryRef": "Costs.ChargeClass",
+              "nativeQueryRef": "ChargeClass"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "PricingCategory"
+                }
+              },
+              "queryRef": "Costs.PricingCategory",
+              "nativeQueryRef": "PricingCategory"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "ChargeDescription"
+                }
+              },
+              "queryRef": "Costs.ChargeDescription",
+              "nativeQueryRef": "ChargeDescription"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "BilledCost"
+                }
+              },
+              "queryRef": "Sum(Costs.BilledCost)",
+              "nativeQueryRef": "BilledCost1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "ContractedCost"
+                }
+              },
+              "queryRef": "Sum(Costs.ContractedCost)",
+              "nativeQueryRef": "ContractedCost1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "PricingQuantity"
+                }
+              },
+              "queryRef": "Sum(Costs.PricingQuantity)",
+              "nativeQueryRef": "PricingQuantity1"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "EffectiveCost"
+                }
+              },
+              "queryRef": "Sum(Costs.EffectiveCost)",
+              "nativeQueryRef": "EffectiveCost1"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Columns that share the same unique values (should only be 1)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSection2dfa477010097d27d2cc",
+  "displayName": "DQ",
+  "displayOption": "FitToWidth",
+  "height": 2720,
+  "width": 1280,
+  "visibility": "HiddenInViewMode"
+}

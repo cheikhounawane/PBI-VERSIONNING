@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "5ff20e5e3f02fcc404a9",
+  "position": {
+    "x": 216.83810176118737,
+    "y": 8.0873245711739816,
+    "z": 1000,
+    "height": 704,
+    "width": 1048.0876708841058,
+    "tabOrder": 3000
+  },
+  "visualGroup": {
+    "displayName": "Layout grid",
+    "groupMode": "ScaleMode"
+  },
+  "isHidden": true
+}

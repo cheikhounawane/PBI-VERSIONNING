@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "ReportSection04cb7247170034c13d74",
+    "ReportSection85de2b23d730d521bd94",
+    "3a7158730bda0341ae20",
+    "ReportSectiond60edbb046ba85e7aebe",
+    "ReportSectionb35903d610c9a37a4dcd",
+    "74788996d3854f1485ee",
+    "ReportSection0f19b4db8a9820050c88",
+    "ReportSection3867a4b32e66201e7c9d",
+    "ReportSectionef6b9d8f58d421ca021e",
+    "ReportSection186ada557ce8442407cd",
+    "ReportSection7cfbc31c105d95e75492",
+    "ReportSection1cf2d1f5b35f16310482",
+    "ReportSection27adbc5b658c5d02bd16",
+    "ReportSection2dfa477010097d27d2cc",
+    "6244831b8b6043fa9620"
+  ],
+  "activePageName": "ReportSection85de2b23d730d521bd94"
+}

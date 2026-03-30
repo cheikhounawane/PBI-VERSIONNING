@@ -1,0 +1,420 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "ca9d6ef5117c152fdd27",
+  "position": {
+    "x": 8,
+    "y": 1624,
+    "z": 16000,
+    "height": 496,
+    "width": 1264,
+    "tabOrder": 16000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Costs"
+                        }
+                      },
+                      "Property": "ChargePeriodStart"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "CountNonNull(Costs.ChargePeriodStart)",
+              "nativeQueryRef": "Row count",
+              "displayName": "Row count"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "BillingAccountId"
+                }
+              },
+              "queryRef": "Costs.BillingAccountId",
+              "nativeQueryRef": "BillingAccountId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "ChargeClass"
+                }
+              },
+              "queryRef": "Costs.ChargeClass",
+              "nativeQueryRef": "ChargeClass"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "ChargePeriodStart"
+                }
+              },
+              "queryRef": "Costs.ChargePeriodStart",
+              "nativeQueryRef": "ChargePeriodStart"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "CommitmentDiscountId"
+                }
+              },
+              "queryRef": "Costs.CommitmentDiscountId",
+              "nativeQueryRef": "CommitmentDiscountId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "RegionId"
+                }
+              },
+              "queryRef": "Costs.RegionId",
+              "nativeQueryRef": "RegionId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "ResourceId"
+                }
+              },
+              "queryRef": "Costs.ResourceId",
+              "nativeQueryRef": "ResourceId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "SkuPriceId"
+                }
+              },
+              "queryRef": "Costs.SkuPriceId",
+              "nativeQueryRef": "SkuPriceId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "Tags"
+                }
+              },
+              "queryRef": "Costs.Tags",
+              "nativeQueryRef": "Tags"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_AccountOwnerId"
+                }
+              },
+              "queryRef": "Costs.x_AccountOwnerId",
+              "nativeQueryRef": "x_AccountOwnerId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_CostCenter"
+                }
+              },
+              "queryRef": "Costs.x_CostCenter",
+              "nativeQueryRef": "x_CostCenter"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_InvoiceSectionId"
+                }
+              },
+              "queryRef": "Costs.x_InvoiceSectionId",
+              "nativeQueryRef": "x_InvoiceSectionId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_SkuDetails"
+                }
+              },
+              "queryRef": "Costs.x_SkuDetails",
+              "nativeQueryRef": "x_SkuDetails"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_SkuMeterId"
+                }
+              },
+              "queryRef": "Costs.x_SkuMeterId",
+              "nativeQueryRef": "x_SkuMeterId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_SkuOfferId"
+                }
+              },
+              "queryRef": "Costs.x_SkuOfferId",
+              "nativeQueryRef": "x_SkuOfferId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_SkuPartNumber"
+                }
+              },
+              "queryRef": "Costs.x_SkuPartNumber",
+              "nativeQueryRef": "x_SkuPartNumber"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Costs"
+                    }
+                  },
+                  "Property": "x_CostAllocationRuleName"
+                }
+              },
+              "queryRef": "Costs.x_CostAllocationRuleName",
+              "nativeQueryRef": "x_CostAllocationRuleName"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "Costs"
+                      }
+                    },
+                    "Property": "ChargePeriodStart"
+                  }
+                },
+                "Function": 5
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "136.26255725521855D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Costs.BillingAccountId"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "133.7086092715232D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Costs.ResourceId"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "117.39735099337747D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Costs.Tags"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Columns that determine uniqueness'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fa85b2929a8ed50d7744",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Costs"
+                  }
+                },
+                "Property": "ChargePeriodStart"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "c",
+              "Entity": "Costs",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 1,
+                  "Left": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "c"
+                            }
+                          },
+                          "Property": "ChargePeriodStart"
+                        }
+                      },
+                      "Function": 5
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "1L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

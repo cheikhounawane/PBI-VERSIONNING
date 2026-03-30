@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "e496c8ac23d1d064521b",
+  "position": {
+    "x": 0,
+    "y": 104.00000000000006,
+    "z": 1937,
+    "height": 280.80123456789806,
+    "width": 200,
+    "tabOrder": 6000
+  },
+  "visualGroup": {
+    "displayName": "Filters",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "parentGroupName": "225a3f546db034727153"
+}
